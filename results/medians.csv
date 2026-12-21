@@ -1,0 +1,5 @@
+,FP,FN,TP,TN
+Flow Duration,3941189.0,1016.0,63139500.0,58145.0
+Total Fwd Packets,4.5,2.0,5.0,2.0
+Total Backward Packets,0.0,1.0,5.0,2.0
+ACK Flag Count,0.0,1.0,1.0,0.0
