@@ -1,0 +1,11 @@
+*.zip
+*.md5
+*.pcap*
+*.csv
+!results/*.csv
+.ipynb_checkpoints/
+.venv/
+data/
+__pycache__/
+*.log
+
