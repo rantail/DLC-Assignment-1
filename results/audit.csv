@@ -1,0 +1,9 @@
+Finding,Count,Decision
+Extra copies,331200,Could cross the split
+Conflicting vectors,719,Remove ambiguous groups
+NaN cells,1358,Impute on train
+Infinity cells,4376,Mark missing
+Negative cells,2446121,Treat as unavailable
+Constant fields,8,Check variance on train
+Copied fields,14,Remove aliases first
+Non-ASCII labels,3,Normalise separators
