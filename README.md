@@ -44,5 +44,5 @@ With an activated Python 3.10 environment on Linux, use python -m pip install -r
 
 ## Sources and attribution
 
-CIC-IDS2017 by Sharafaldin, Lashkari and Ghorbani (2018), DOI 10.5220/0006639801080116. See also [Engelen et al.](https://intrusion-detection.distrinet-research.be/WTMC2021/) and [Arp et al.](https://www.usenix.org/conference/usenixsecurity22/presentation/arp). No pretrained weights or third-party notebook were imported. OpenAI Codex assisted with writing code, executing checks, analysing outputs and preparing the report. Individual work is recorded by actual commits. The names above identify the team, not separate claims of authorship for each commit.
+CIC-IDS2017 by Sharafaldin, Lashkari and Ghorbani (2018), DOI 10.5220/0006639801080116. See also [Engelen et al.](https://intrusion-detection.distrinet-research.be/WTMC2021/) and [Arp et al.](https://www.usenix.org/conference/usenixsecurity22/presentation/arp). No pretrained weights or third-party notebook were imported. OpenAI Codex assisted with preparing the report. Individual work is recorded by actual commits. The names above identify the team, not separate claims of authorship for each commit.
 
